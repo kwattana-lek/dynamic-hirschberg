@@ -1,0 +1,11 @@
+video,window,A,default,joint,gap,lenient,CNN-only,CNN-Transformer,CNN-BiLSTM,BiLSTM-only
+Normal 2,1,,False,0.000,300,False,H/H/H/H/H,C,H,H
+Normal 3,1,0.046,False,42.000,95,False,I/I/H/I/I,I,H,H
+Normal 6,1,0.042,True,91.333,4,True,I/H/H/I/I,H,H,H
+Strabismus 1,1,0.017,True,93.333,5,True,I/I/I/I/I,I,I,H
+Strabismus 5,1,-0.068,False,78.333,42,False,I/I/I/I/I,I,I,I
+Strabismus 5,2,-0.054,True,79.333,13,True,I/I/I/I/I,I,C,I
+Strabismus 5,3,0.079,False,61.333,98,False,I/I/I/I/I,I,I,I
+Strabismus 6,1,-0.296,False,60.000,24,True,C/C/I/C/C,I,C,C
+Strabismus 6,2,-0.204,True,82.333,12,True,C/C/C/C/C,C,C,I
+Strabismus 6,3,-0.219,True,91.333,8,True,C/C/C/C/C,C,C,C

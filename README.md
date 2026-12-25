@@ -126,3 +126,14 @@ Wattanapong Kurdthongmee, School of Engineering and Technology, Walailak Univers
 ## License
 
 Code: MIT License (see `LICENSE`). The Dreamstime videos are not part of this repository and remain under the Dreamstime licence.
+
+## Revision 1 (`experiments/revision1/`)
+
+Experiments added in the first revision; all outputs are in `experiments/revision1/results/`. Run the scripts in this order:
+
+| Script | Purpose |
+|---|---|
+| `generalization.py`, `heldout_factors.py`, `plot_generalization.py` | tests outside the training generator, detection by deviation size, signal ablation, figure |
+| `geometry_error.py` | error of the uncalibrated index in degrees and prism diopters |
+| `iris_model_measure.py`, `columbia_candidates.py`, `iris_centre_analysis.py` | iris-center accuracy and reflex availability on Columbia Gaze (`DH_COLUMBIA_DIR`; dataset not included) |
+| `video_failures.py`, `classify_adaptive.py` | adaptive reflex detector (`src/dh_adaptive.py`) and failure analysis of the stock clips (`DH_VIDEO_DIR`) |

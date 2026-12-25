@@ -1,0 +1,205 @@
+{
+  "deg_per_iris_diameter": 147.06,
+  "systematic": {
+    "head yaw 10, fixating camera, 50 cm": {
+      "bias_deg_dev0": -0.00044196586105497705,
+      "bias_deg_dev20PD": 0.00042496461739208294,
+      "bias_pd_dev0": -0.0007713759456974124,
+      "bias_pd_dev20PD": 0.0007417031778105816
+    },
+    "head yaw 10, foreshortened iris": {
+      "bias_deg_dev0": -0.0004429917063240285,
+      "bias_deg_dev20PD": 0.00046617651251527447,
+      "bias_pd_dev0": -0.0007731663834536148,
+      "bias_pd_dev20PD": 0.0008136315039035633
+    },
+    "head yaw 20, fixating camera, 50 cm": {
+      "bias_deg_dev0": -0.0017168501849046706,
+      "bias_deg_dev20PD": -0.0013494801049115312,
+      "bias_pd_dev0": -0.002996468849902821,
+      "bias_pd_dev20PD": -0.0023552871025219945
+    },
+    "head yaw 20, foreshortened iris": {
+      "bias_deg_dev0": -0.0017208351593041692,
+      "bias_deg_dev20PD": -0.001334228897430721,
+      "bias_pd_dev0": -0.003003423942296974,
+      "bias_pd_dev20PD": -0.0023286687239629012
+    },
+    "head yaw 30, fixating camera, 50 cm": {
+      "bias_deg_dev0": -0.0036768870571939507,
+      "bias_deg_dev20PD": -0.005065336156298431,
+      "bias_pd_dev0": -0.00641737854600946,
+      "bias_pd_dev20PD": -0.008840679387804385
+    },
+    "head yaw 30, foreshortened iris": {
+      "bias_deg_dev0": -0.0036854214656803263,
+      "bias_deg_dev20PD": -0.0051375590909957655,
+      "bias_pd_dev0": -0.0064322738988506845,
+      "bias_pd_dev20PD": -0.008966732189395832
+    },
+    "distance 30 cm, fixating camera": {
+      "bias_deg_dev0": 0.07422291806700702,
+      "bias_deg_dev20PD": 0.18017489559981217,
+      "bias_pd_dev0": 0.12954350253521132,
+      "bias_pd_dev20PD": 0.31446555232766177
+    },
+    "distance 100 cm, fixating camera": {
+      "bias_deg_dev0": -0.04644496226390313,
+      "bias_deg_dev20PD": -0.11178807056278624,
+      "bias_pd_dev0": -0.08106176900221346,
+      "bias_pd_dev20PD": -0.1951072371471651
+    },
+    "light 10 mm beside camera, 50 cm": {
+      "bias_deg_dev0": -0.0025186389042768033,
+      "bias_deg_dev20PD": -0.0025186389042768033,
+      "bias_pd_dev0": -0.004395854157676698,
+      "bias_pd_dev20PD": -0.004395854157676698
+    },
+    "light 50 mm beside camera, 50 cm": {
+      "bias_deg_dev0": -0.06207476203364273,
+      "bias_deg_dev20PD": -0.06207476203364375,
+      "bias_pd_dev0": -0.10834094037720339,
+      "bias_pd_dev20PD": -0.10834094037720517
+    },
+    "light 100 mm beside camera, 50 cm": {
+      "bias_deg_dev0": -0.23768068734517925,
+      "bias_deg_dev20PD": -0.23768068734518027,
+      "bias_pd_dev0": -0.4148334358114232,
+      "bias_pd_dev20PD": -0.414833435811425
+    },
+    "target 100 mm beside camera (gaze 11 deg)": {
+      "bias_deg_dev0": 0.11468013267439105,
+      "bias_deg_dev20PD": 0.27036002614308036,
+      "bias_pd_dev0": 0.20015485746513917,
+      "bias_pd_dev20PD": 0.47187076440724074
+    },
+    "target 200 mm beside camera (gaze 22 deg)": {
+      "bias_deg_dev0": 0.34461171409497304,
+      "bias_deg_dev20PD": 0.2594371470576982,
+      "bias_pd_dev0": 0.6014681580155583,
+      "bias_pd_dev20PD": 0.4528063364591336
+    },
+    "distant target 1 m behind camera": {
+      "bias_deg_dev0": 4.759987441111828,
+      "bias_deg_dev20PD": 4.670461005527554,
+      "bias_pd_dev0": 8.326911207956325,
+      "bias_pd_dev20PD": 8.169595022371752
+    },
+    "distant target 6 m behind camera": {
+      "bias_deg_dev0": 6.588421414233268,
+      "bias_deg_dev20PD": 6.459194291201712,
+      "bias_pd_dev0": 11.549916263020524,
+      "bias_pd_dev20PD": 11.321422752356732
+    },
+    "foreshortened iris (no correction)": {
+      "bias_deg_dev0": 0.01828775801792432,
+      "bias_deg_dev20PD": 0.560656413769107,
+      "bias_pd_dev0": 0.031918160105984764,
+      "bias_pd_dev20PD": 0.9785612725690103
+    }
+  },
+  "between_person": {
+    "0PD | all": {
+      "absolute_sd_deg": 5.5277595591035364,
+      "absolute_sd_pd": 9.677805879528165,
+      "change_sd_deg": 0.0,
+      "change_sd_pd": 0.0,
+      "absolute_bias_deg": 0.037782580318809635,
+      "change_bias_deg": 0.0
+    },
+    "0PD | kappa only": {
+      "absolute_sd_deg": 5.322785289893501,
+      "absolute_sd_pd": 9.316831067447415,
+      "change_sd_deg": 0.0,
+      "change_sd_pd": 0.0,
+      "absolute_bias_deg": -0.04609760275518549,
+      "change_bias_deg": 0.0
+    },
+    "0PD | HR and iris only": {
+      "absolute_sd_deg": 0.9869025823503965,
+      "absolute_sd_pd": 1.7226403127553234,
+      "change_sd_deg": 0.0,
+      "change_sd_pd": 0.0,
+      "absolute_bias_deg": 0.11829939139222904,
+      "change_bias_deg": 0.0
+    },
+    "10PD | all": {
+      "absolute_sd_deg": 5.654101439751694,
+      "absolute_sd_pd": 9.900427206574202,
+      "change_sd_deg": 0.6996121872022024,
+      "change_sd_pd": 1.2211143042174046,
+      "absolute_bias_deg": 0.22374293921309749,
+      "change_bias_deg": 0.08219638657677944
+    },
+    "10PD | kappa only": {
+      "absolute_sd_deg": 5.238126017196498,
+      "absolute_sd_pd": 9.167810577195077,
+      "change_sd_deg": 0.033467013321730826,
+      "change_sd_pd": 0.05841096397026286,
+      "absolute_bias_deg": -0.02922981617942553,
+      "change_bias_deg": 0.012978609659785253
+    },
+    "10PD | HR and iris only": {
+      "absolute_sd_deg": 1.6609717672500226,
+      "absolute_sd_pd": 2.8997549629224992,
+      "change_sd_deg": 0.6993100498074849,
+      "change_sd_pd": 1.2205868963871154,
+      "absolute_bias_deg": 0.23416379822652847,
+      "change_bias_deg": 0.10976642150158553
+    },
+    "20PD | all": {
+      "absolute_sd_deg": 5.828980850300322,
+      "absolute_sd_pd": 10.208735220696251,
+      "change_sd_deg": 1.401291007895822,
+      "change_sd_pd": 2.446201939442392,
+      "absolute_bias_deg": 0.1604516304348178,
+      "change_bias_deg": 0.0968393880674151
+    },
+    "20PD | kappa only": {
+      "absolute_sd_deg": 5.269057772186018,
+      "absolute_sd_pd": 9.222253120230679,
+      "change_sd_deg": 0.09344210259044301,
+      "change_sd_pd": 0.16308737960924127,
+      "absolute_bias_deg": -0.014587434122544499,
+      "change_bias_deg": -0.07053204773904506
+    },
+    "20PD | HR and iris only": {
+      "absolute_sd_deg": 2.3658343870263567,
+      "absolute_sd_pd": 4.13150829663753,
+      "change_sd_deg": 1.3914305290734614,
+      "change_sd_pd": 2.4289819314705894,
+      "absolute_bias_deg": 0.21625004499454045,
+      "change_bias_deg": 0.10392425343433388
+    },
+    "40PD | all": {
+      "absolute_sd_deg": 6.263726379691106,
+      "absolute_sd_pd": 10.976026201410592,
+      "change_sd_deg": 2.6203092828716628,
+      "change_sd_pd": 4.576493478862434,
+      "absolute_bias_deg": -0.2428454315439028,
+      "change_bias_deg": -0.3665665348724491
+    },
+    "40PD | kappa only": {
+      "absolute_sd_deg": 5.085197264369957,
+      "absolute_sd_pd": 8.898721404420593,
+      "change_sd_deg": 0.2719916000073797,
+      "change_sd_pd": 0.47471846178879523,
+      "absolute_bias_deg": -0.6497744288417358,
+      "change_bias_deg": -0.6636231889103392
+    },
+    "40PD | HR and iris only": {
+      "absolute_sd_deg": 3.5751890938216566,
+      "absolute_sd_pd": 6.247993301594263,
+      "change_sd_deg": 2.604759560678996,
+      "change_sd_pd": 4.549297589451239,
+      "absolute_bias_deg": -0.25497794703609616,
+      "change_bias_deg": -0.35914158505251836
+    }
+  },
+  "amplitude_equivalents_pd": {
+    "0.04": 10.302949888657883,
+    "0.08": 20.826979784754716,
+    "0.2": 56.374701065401545,
+    "0.25": 74.714327986311
+  }
+}
