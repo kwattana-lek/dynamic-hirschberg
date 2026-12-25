@@ -135,7 +135,7 @@ Experiments added in the first revision; all outputs are in `experiments/revisio
 |---|---|
 | `generalization.py`, `heldout_factors.py`, `plot_generalization.py` | tests outside the training generator, detection by deviation size, signal ablation, figure |
 | `geometry_error.py` | error of the uncalibrated index in degrees and prism diopters |
-| `iris_model_measure.py`, `columbia_candidates.py`, `iris_centre_analysis.py` | iris-center accuracy and reflex availability on Columbia Gaze (`DH_COLUMBIA_DIR`; dataset not included) |
+| `iris_model_measure.py`, `columbia_candidates.py`, `iris_centre_analysis.py` | consistency of the iris landmarks with known gaze, and reflex availability on Columbia Gaze (`DH_COLUMBIA_DIR`; dataset not included) |
 | `video_failures.py`, `classify_adaptive.py` | adaptive reflex detector (`src/dh_adaptive.py`) and failure analysis of the stock clips (`DH_VIDEO_DIR`) |
 | `video_fullres.py`, `classify_fullres.py`, `plot_real_signals.py`, `latency_fullres.py` | **real-video results of the revised paper**: both detectors on the full-resolution clips (`DH_FULLRES_DIR`), at native width, 1920 px and 580 px |
 
