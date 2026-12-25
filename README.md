@@ -137,3 +137,6 @@ Experiments added in the first revision; all outputs are in `experiments/revisio
 | `geometry_error.py` | error of the uncalibrated index in degrees and prism diopters |
 | `iris_model_measure.py`, `columbia_candidates.py`, `iris_centre_analysis.py` | iris-center accuracy and reflex availability on Columbia Gaze (`DH_COLUMBIA_DIR`; dataset not included) |
 | `video_failures.py`, `classify_adaptive.py` | adaptive reflex detector (`src/dh_adaptive.py`) and failure analysis of the stock clips (`DH_VIDEO_DIR`) |
+| `video_fullres.py`, `classify_fullres.py`, `plot_real_signals.py`, `latency_fullres.py` | **real-video results of the revised paper**: both detectors on the full-resolution clips (`DH_FULLRES_DIR`), at native width, 1920 px and 580 px |
+
+`video_failures.py` and `classify_adaptive.py` are the earlier run on 580-px versions of the clips; their output files (`video_*.csv`) are kept for comparison and are not the results reported in the revised paper.
